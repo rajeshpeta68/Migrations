@@ -1,0 +1,15 @@
+Good morning, and thank you for giving me this opportunity.
+
+I'm a DevOps and Cloud Engineering professional with over 12 years of experience in IT, specializing in DevOps, Cloud Infrastructure, Platform Engineering, Automation and CI/CD.
+
+Currently, I'm working with Nokia as a Senior DevOps Engineer in Bangalore. My primary responsibilities involve supporting and evolving cloud-native platforms, automating infrastructure provisioning and application deployments, managing CI/CD pipelines, and ensuring platform stability across development and integration environments.
+
+I have hands-on experience with AWS, Kubernetes, Docker, OpenShift, Terraform, Ansible, Jenkins, Linux, Python and Shell scripting. I have also worked extensively on infrastructure automation, configuration management, release engineering, build management and production troubleshooting.
+
+Before Nokia, I worked with BNY Mellon, where I was involved in AWS cloud infrastructure, Infrastructure as Code, CI/CD automation and CloudOps initiatives. I also worked with CGI and Amigos, where I built a strong foundation in Linux administration, release management, automation and DevOps engineering.
+
+Over the years, my role has evolved from Linux administration and release management into cloud infrastructure engineering, DevOps automation and platform engineering. I have also been involved in infrastructure design, technology migrations and improving operational efficiency.
+
+Alongside my core DevOps expertise, I'm expanding my knowledge into AI infrastructure, MLOps, GenAI and LLM technologies, particularly around automation and Kubernetes-based AI workloads.
+
+I'm now looking for an opportunity where I can leverage my experience in designing scalable, reliable and automated platforms, contribute to engineering excellence and take on more ownership in platform and infrastructure architecture.
