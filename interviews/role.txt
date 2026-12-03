@@ -1,0 +1,38 @@
+Currently, at Nokia, I'm working as a Senior DevOps Engineer, primarily focusing on DevOps, Platform Engineering, CI/CD automation and cloud-native infrastructure.
+
+My responsibilities are broadly divided into the following areas:
+
+**1. Platform Engineering and Infrastructure Management**
+- Supporting and maintaining cloud-native platforms built on Kubernetes, OpenShift, Docker and Red Hat Enterprise Linux.
+- Managing platform provisioning, configuration, deployment and lifecycle management.
+- Working on platform upgrades, integration activities and environment readiness.
+- Troubleshooting infrastructure and platform-level issues.
+
+**2. DevOps and Infrastructure Automation**
+- Automating infrastructure provisioning and configuration management using Terraform and Ansible.
+- Developing Shell and Python scripts to eliminate repetitive manual activities.
+- Improving deployment consistency and operational efficiency through automation.
+- Managing infrastructure configurations across multiple environments.
+
+**3. CI/CD and Build Engineering**
+- Working on CI/CD pipelines and build automation to streamline software integration and delivery.
+- Supporting Jenkins-based automation and build validation workflows.
+- Troubleshooting pipeline failures, deployment issues and integration-related problems.
+- Maintaining build environments and supporting legacy and newer CI use cases.
+
+**4. Site Reliability Engineering and Operational Excellence**
+- Investigating platform failures, infrastructure issues and deployment-related incidents.
+- Performing root cause analysis and implementing corrective actions.
+- Improving platform reliability, stability and repeatability.
+- Collaborating with development, QA and infrastructure teams to resolve complex integration issues.
+
+**5. Platform Integration and Release Management**
+- Supporting product integration and validation across different release branches.
+- Managing integration lab environments and coordinating build validation activities.
+- Working with cross-functional teams to ensure release readiness.
+- Supporting technology upgrades and compatibility validation.
+
+**6. AI Infrastructure and Emerging Technologies**
+- Exploring AI infrastructure, MLOps and GenAI-related technologies.
+- Building knowledge around MLflow, Kubernetes-based AI workloads, GPU infrastructure and automation.
+- Identifying opportunities to extend existing DevOps and platform engineering practices into AI/ML environments.
